@@ -1,0 +1,13 @@
+body{
+  background-color: black;
+}
+h4{
+  color: white;
+  font-weight: bold;
+  font-family: Sans-Serif,verdana,Consolas;
+}
+img{
+  width: 100%;
+  height: 200%;
+  border-radius: 10px;
+}
